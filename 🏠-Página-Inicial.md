@@ -1,6 +1,6 @@
 ## 🛠️ Sistema Web - Visão Geral
 
-Este repositório contém a documentação do sistema web composto por três principais camadas: **Frontend**, **Backend** e **Banco de Dados**, todos integrados em uma arquitetura moderna baseada em APIs RESTful e banco de dados na nuvem (Azure SQL).
+Este sistema contém a documentação do sistema web composto por três principais camadas: **Frontend**, **Backend** e **Banco de Dados**, todos integrados em uma arquitetura moderna baseada em APIs RESTful e banco de dados na nuvem (Azure SQL).
 
 
 # 📊 Diagrama de Contexto
