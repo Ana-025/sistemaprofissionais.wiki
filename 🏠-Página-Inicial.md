@@ -55,8 +55,7 @@ Apresenta uma divisão clara entre as camadas Frontend e Backend, com comunicaç
 - Alta disponibilidade e integração com outros serviços Azure.
 - Utilizado para persistência dos dados do sistema.
 
-![WhatsApp Image 2025-05-04 at 15 25 21 (1)](https://github.com/user-attachments/assets/52a21859-8929-456d-b360-231bf060af0f)
-
+![WhatsApp Image 2025-05-04 at 15 28 02 (1)](https://github.com/user-attachments/assets/c798ddaa-9798-4ca3-b02f-24679419f645)
 
 # 🧩 Diagrama de Componente
 
