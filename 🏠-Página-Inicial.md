@@ -9,14 +9,14 @@ O sistema é acessado por três tipos de usuários: Usuário, Prestador e Admini
 
 ## 🧑‍💻 Atores
 
-- Usuário/Prestador: Acessam uma interface comum no navegador.
-- Administrador: Acessa um painel administrativo exclusivo.
+- **Usuário/Prestador:** Acessam uma interface comum no navegador.
+- **Administrador:** Acessa um painel administrativo exclusivo.
 
 ## 🧱 Componentes
 
-- Frontend: Desenvolvido com React, exibe a interface gráfica e lida com a interação do usuário.
-- Backend: Criado com Express.js (Node.js), processa as requisições recebidas e realiza operações no banco.
-- Banco de Dados: Utiliza Azure SQL, com consultas SQL do tipo CRUD (Create, Read, Update, Delete).
+- **Frontend:** Desenvolvido com React, exibe a interface gráfica e lida com a interação do usuário.
+- **Backend:** Criado com Express.js (Node.js), processa as requisições recebidas e realiza operações no banco.
+- **Banco de Dados:** Utiliza Azure SQL, com consultas SQL do tipo CRUD (Create, Read, Update, Delete).
 
 ## 🔄 Fluxo de Interação
 
