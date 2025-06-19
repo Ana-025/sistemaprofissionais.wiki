@@ -108,9 +108,6 @@ A interface do sistema foi desenvolvida com React, utilizando ferramentas modern
 
 A API do sistema foi construída utilizando Node.js com o framework Express.js, que permite criar rotas e middleware de forma ágil.
 
-## Funcionalidades
-Atualmente, o backend da aplicação está funcionando com sucesso as partes de login de usuários, cadastro de serviços e exibição de serviços. Essas operações estão sendo executadas por meio dos métodos HTTP.
-
 ## Exemplos de Endpoints
 POST: Utilizado para cadastrar novos serviços e realizar login. 
 GET: Responsável pela exibição e consulta de serviços disponíveis. 
@@ -126,8 +123,6 @@ Usuário Comum: Tem acesso restrito à visualização de serviços (GET). Não p
 - Autenticação com JWT (JSON Web Token).
 - Camada de serviço com regras de negócio.
 - Comunicação direta com o banco de dados via drivers ou ORM.
-
-## Exemplos de Endpoints
 
 # 🗄️ Banco de Dados - Azure SQL
 
