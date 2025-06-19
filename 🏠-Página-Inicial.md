@@ -69,18 +69,18 @@ O **Diagrama de Componente** apresenta a arquitetura modular do sistema, destaca
 
 ## Camada de Rotas (*.routes.js) 
 Cada arquivo de rota direciona as requisições para os controladores correspondentes: 
-servicos.routes.js – Gerencia as rotas relacionadas a serviços. 
-usuarios.routes.js – Responsável pelas rotas de usuários. 
-login.routes.js – Lida com as rotas de autenticação e login.  
+- **servicos.routes.js:** Gerencia as rotas relacionadas a serviços. 
+- **usuarios.routes.js:** Responsável pelas rotas de usuários. 
+- **login.routes.js:** Lida com as rotas de autenticação e login.  
 
 ## Camada de Controladores (*.controller.js) 
-servico.controller.js – Controla as operações sobre os serviços, incluindo autenticação (auth.middleware.js) e verificação de tipo de usuário (verificarTipo.js). 
-usuario.controller.js – Processa as ações relacionadas aos usuários e transmite ao serviço de usuários (usuario.service.js) e ao serviço de serviços (servico.service.js), quando necessário. 
-login.controller.js – Gerencia o fluxo de autenticação, como login e verificação de credenciais.  
+-**servico.controller.js:** Controla as operações sobre os serviços, incluindo autenticação (auth.middleware.js) e verificação de tipo de usuário (verificarTipo.js). 
+-**usuario.controller.js:** Processa as ações relacionadas aos usuários e transmite ao serviço de usuários (usuario.service.js) e ao serviço de serviços (servico.service.js), quando necessário. 
+-**login.controller.js:** Gerencia o fluxo de autenticação, como login e verificação de credenciais.  
 
 ## Camada de Serviços (*.service.js) 
-usuario.service.js – Implementa a lógica de manipulação dos dados dos usuários. 
-servico.service.js – Trata das regras e operações relacionadas aos serviços disponibilizados pelo sistema.  
+-**usuario.service.js:** Implementa a lógica de manipulação dos dados dos usuários. 
+-**servico.service.js:** Trata das regras e operações relacionadas aos serviços disponibilizados pelo sistema.  
 
 ## Middlewares e Utilitários 
 auth.middleware.js – Middleware de autenticação que valida tokens ou sessões, garantindo a segurança nas rotas protegidas. 
