@@ -109,16 +109,16 @@ A interface do sistema foi desenvolvida com React, utilizando ferramentas modern
 A API do sistema foi construída utilizando Node.js com o framework Express.js, que permite criar rotas e middleware de forma ágil.
 
 ## Exemplos de Endpoints
-POST: Utilizado para cadastrar novos serviços e realizar login. 
-GET: Responsável pela exibição e consulta de serviços disponíveis. 
-PUT: Utilizado para a edição de serviços existentes. 
-DELETE: Responsável pela exclusão de serviços. 
+- **POST:** Utilizado para cadastrar novos serviços e realizar login. 
+- **GET:** Responsável pela exibição e consulta de serviços disponíveis. 
+- **PUT:** Utilizado para a edição de serviços existentes. 
+- **DELETE:** Responsável pela exclusão de serviços. 
 
-Regras de Permissão por Tipo de Usuário  
-Usuário Administrador: Possui permissão total sobre o sistema, incluindo cadastro, edição, exclusão e visualização de todos os serviços. 
-Usuário Prestador: Pode cadastrar novos serviços (POST). Tem permissão para editar (PUT) e excluir (DELETE) apenas os serviços que ele mesmo cadastrou. Pode também visualizar os serviços disponíveis (GET). 
+**Regras de Permissão por Tipo de Usuário**  
+- **Usuário Administrador:** Possui permissão total sobre o sistema, incluindo cadastro, edição, exclusão e visualização de todos os serviços. 
+- **Usuário Prestador:** Pode cadastrar novos serviços (POST). Tem permissão para editar (PUT) e excluir (DELETE) apenas os serviços que ele mesmo cadastrou. Pode também visualizar os serviços disponíveis (GET). 
 
-Usuário Comum: Tem acesso restrito à visualização de serviços (GET). Não possui permissão para cadastrar, editar ou excluir serviços
+**Usuário Comum:** Tem acesso restrito à visualização de serviços (GET). Não possui permissão para cadastrar, editar ou excluir serviços
 - API RESTful com rotas para autenticação, cadastro e gestão de serviços.
 - Autenticação com JWT (JSON Web Token).
 - Camada de serviço com regras de negócio.
