@@ -9,8 +9,8 @@ O sistema é acessado por três tipos de usuários: **Usuário**, **Prestador** 
 
 ## 🧑‍💻 Atores
 
-- **Usuário/Prestador:** Acessam uma interface comum no navegador.
-- **Administrador:** Acessa um painel administrativo exclusivo.
+- **Usuário/Prestador: Acessam uma interface comum no navegador.
+- **Administrador: Acessa um painel administrativo exclusivo.
 
 ## 🧱 Componentes
 
