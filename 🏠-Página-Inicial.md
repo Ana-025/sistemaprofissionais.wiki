@@ -1,22 +1,22 @@
 ## 🛠️ Sistema Web - Visão Geral
 
-Este sistema contém a documentação do sistema web composto por três principais camadas: **Frontend**, **Backend** e **Banco de Dados**, todos integrados em uma arquitetura moderna baseada em APIs RESTful e banco de dados na nuvem (Azure SQL).
+Este sistema contém a documentação do sistema web composto por três principais camadas: Frontend, Backend e Banco de Dados, todos integrados em uma arquitetura moderna baseada em APIs RESTful e banco de dados na nuvem (Azure SQL).
 
 
 # 📊 Diagrama de Contexto
 
-O sistema é acessado por três tipos de usuários: **Usuário**, **Prestador** e **Administrador**, todos utilizando um navegador web.
+O sistema é acessado por três tipos de usuários: Usuário, Prestador e Administrador, todos utilizando um navegador web.
 
 ## 🧑‍💻 Atores
 
-- **Usuário/Prestador: Acessam uma interface comum no navegador.
-- **Administrador: Acessa um painel administrativo exclusivo.
+- Usuário/Prestador: Acessam uma interface comum no navegador.
+- Administrador: Acessa um painel administrativo exclusivo.
 
 ## 🧱 Componentes
 
-- **Frontend:** Desenvolvido com React, exibe a interface gráfica e lida com a interação do usuário.
-- **Backend:** Criado com Express.js (Node.js), processa as requisições recebidas e realiza operações no banco.
-- **Banco de Dados:** Utiliza Azure SQL, com consultas SQL do tipo CRUD (Create, Read, Update, Delete).
+- Frontend: Desenvolvido com React, exibe a interface gráfica e lida com a interação do usuário.
+- Backend: Criado com Express.js (Node.js), processa as requisições recebidas e realiza operações no banco.
+- Banco de Dados: Utiliza Azure SQL, com consultas SQL do tipo CRUD (Create, Read, Update, Delete).
 
 ## 🔄 Fluxo de Interação
 
@@ -31,20 +31,20 @@ O sistema é acessado por três tipos de usuários: **Usuário**, **Prestador** 
 
 # 🧱 Diagrama de Container
 
-Apresenta uma divisão clara entre as camadas **Frontend** e **Backend**, com comunicação via API REST.
+Apresenta uma divisão clara entre as camadas Frontend e Backend, com comunicação via API REST.
 
 ## 🔹 1. Frontend
 
-- Desenvolvido em **React**, com:
-  - **Vite:** Empacotamento e otimização.
-  - **Material UI (MUI):** Componentes de interface visual.
+- Desenvolvido em React, com:
+  - Vite: Empacotamento e otimização.
+  - Material UI (MUI): Componentes de interface visual.
 - Responsável por renderizar a interface e captar interações do usuário.
 - Envia requisições REST para o backend via HTTP.
 
 ## 🔹 2. Backend (Node.js)
 
-- Desenvolvido em **Node.js** com **Express.js**.
-- Expõe uma **API RESTful** que:
+- Desenvolvido em Node.js com Express.js.
+- Expõe uma API RESTful que:
   - Processa autenticações (com JWT),
   - Valida dados,
   - Realiza operações de CRUD no banco de dados.
@@ -90,7 +90,7 @@ auth.middleware.js – Middleware de autenticação que valida tokens ou sessõe
 
 # 🌐 Frontend - React
 
-A interface do sistema foi desenvolvida com **React**, utilizando ferramentas modernas para melhorar desempenho e usabilidade.
+A interface do sistema foi desenvolvida com React, utilizando ferramentas modernas para melhorar desempenho e usabilidade.
 
 ## Tecnologias Utilizadas
 
@@ -107,7 +107,7 @@ A interface do sistema foi desenvolvida com **React**, utilizando ferramentas mo
 
 # 🔧 Backend - Node.js / Express
 
-A API do sistema foi construída utilizando **Node.js** com o framework **Express.js**, que permite criar rotas e middleware de forma ágil.
+A API do sistema foi construída utilizando Node.js com o framework Express.js, que permite criar rotas e middleware de forma ágil.
 
 ## Funcionalidades
 Atualmente, o backend da aplicação está funcionando com sucesso as partes de login de usuários, cadastro de serviços e exibição de serviços. Essas operações estão sendo executadas por meio dos métodos HTTP.
@@ -124,7 +124,7 @@ Usuário Prestador: Pode cadastrar novos serviços (POST). Tem permissão para e
 
 Usuário Comum: Tem acesso restrito à visualização de serviços (GET). Não possui permissão para cadastrar, editar ou excluir serviços
 - API RESTful com rotas para autenticação, cadastro e gestão de serviços.
-- Autenticação com **JWT (JSON Web Token)**.
+- Autenticação com JWT (JSON Web Token).
 - Camada de serviço com regras de negócio.
 - Comunicação direta com o banco de dados via drivers ou ORM.
 
@@ -132,7 +132,7 @@ Usuário Comum: Tem acesso restrito à visualização de serviços (GET). Não p
 
 # 🗄️ Banco de Dados - Azure SQL
 
-O sistema utiliza um banco de dados relacional hospedado na nuvem via **Azure SQL Server**.
+O sistema utiliza um banco de dados relacional hospedado na nuvem via Azure SQL Server.
 
 ## Características
 
