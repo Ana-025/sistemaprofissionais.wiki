@@ -4,15 +4,15 @@ O sistema interage com três tipos principais de usuários:
 Pesquisar serviços com filtros
 Visualizar serviços disponíveis
 Cadastrar-se como prestador
-Login no Sistema
+Login no Sistema.
 
 **Prestador de Serviços:**
 Acessar com login
-Cadastrar, editar e excluir seus próprios serviços
+Cadastrar, editar e excluir seus próprios serviços.
 
 **Administrador:**
 Moderar e aprovar/reprovar serviços
-Gerenciar perfis de prestadores
+Gerenciar perfis de prestadores.
 
 ## 🧑‍💻 Atores
 **Usuário Visitante –** Alguém que acessa o sistema sem cadastro inicial.
