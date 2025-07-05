@@ -1,0 +1,2 @@
+- Conexão segura entre backend e Azure SQL.
+- Acesso controlado com autenticação e permissões definidas.
