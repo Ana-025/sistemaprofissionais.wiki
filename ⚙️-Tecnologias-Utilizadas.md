@@ -1,8 +1,13 @@
 **Camada e Tecnologia Sugerida**
+
 Frontend: ReactJS, Bootstrap
+
 Backend: Node.js ou Django
+
 Autenticação: JWT ou OAuth2
+
 Banco de Dados: PostgreSQL ou MySQL
+
 Armazenamento de Imagens: Azure Blob Storage ou equivalente
 
 - **React**: Biblioteca principal para construção da UI.
