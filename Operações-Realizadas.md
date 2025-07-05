@@ -1,0 +1,3 @@
+- Criação de usuários e serviços.
+- Consulta e atualização de registros.
+- Relacionamentos normalizados.
