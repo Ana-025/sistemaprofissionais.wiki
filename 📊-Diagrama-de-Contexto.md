@@ -35,17 +35,17 @@ Gerenciar perfis de prestadores.
 4. Os dados são persistidos ou recuperados no banco e retornados ao frontend.
 
 **1. Usuário Visitante**
-Pesquisar Serviços: Permite busca por filtros como nome, categoria, localização etc.
-Visualizar Serviços: Permite consultar todos os serviços disponíveis publicamente.
-Cadastrar como Prestador: Acesso a um formulário para criar um perfil de prestador e começar a oferecer serviços.
+-**Pesquisar Serviços:** Permite busca por filtros como nome, categoria, localização etc.
+-**Visualizar Serviços:** Permite consultar todos os serviços disponíveis publicamente.
+-**Cadastrar como Prestador:** Acesso a um formulário para criar um perfil de prestador e começar a oferecer serviços.
 
 **2. Prestador de Serviços**
-Login no Sistema: Autenticação de prestador já cadastrado.
-Gerenciar Serviços: Criar, editar ou excluir seus próprios serviços.
+-**Login no Sistema:** Autenticação de prestador já cadastrado.
+-**Gerenciar Serviços:** Criar, editar ou excluir seus próprios serviços.
 
 **3. Administrador do Sistema**
-Aprovar ou Rejeitar Serviços: Ações de moderação, avaliando se os serviços atendem aos critérios da plataforma.
-Gerenciar Prestadores: Visualização e controle dos perfis de prestadores (ex: banir, suspender, editar permissões).
+-**Aprovar ou Rejeitar Serviços:** Ações de moderação, avaliando se os serviços atendem aos critérios da plataforma.
+-**Gerenciar Prestadores:** Visualização e controle dos perfis de prestadores (ex: banir, suspender, editar permissões).
 
 
 ![WhatsApp Image 2025-07-05 at 12 06 42](https://github.com/user-attachments/assets/5b1fe8af-d47e-412d-9fc9-88268294ab55)
