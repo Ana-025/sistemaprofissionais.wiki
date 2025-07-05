@@ -208,7 +208,7 @@ Recuperação e exibição nas páginas de visualização pública.
 - Conexão segura entre backend e Azure SQL.
 - Acesso controlado com autenticação e permissões definidas.
 
-📌 Glossário
+# 📌 Glossário
 Usuário Visitante: Qualquer pessoa acessando sem login.
 
 Prestador: Usuário que oferece serviços.
