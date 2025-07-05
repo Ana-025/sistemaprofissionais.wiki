@@ -1,1 +1,3 @@
-hh
+- **Usuário Administrador:** Possui permissão total sobre o sistema, incluindo cadastro, edição, exclusão e visualização de todos os serviços. 
+- **Usuário Prestador:** Pode cadastrar novos serviços (POST). Tem permissão para editar (PUT) e excluir (DELETE) apenas os serviços que ele mesmo cadastrou. Pode também visualizar os serviços disponíveis (GET). 
+- **Usuário Comum:** Tem acesso restrito à visualização de serviços (GET). Não possui permissão para cadastrar, editar ou excluir serviços.
