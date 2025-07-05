@@ -23,7 +23,7 @@ Aprovar ou rejeitar com base em critérios da plataforma.
 Garantir que o conteúdo seja legítimo, ético e funcional.
 
 # 👤 6. Gerenciamento de Prestadores (Administrador)
-Visualizar a lista de prestadores cadastrados.
+Irá visualizar a lista de prestadores cadastrados.
 Alterar permissões, bloquear ou excluir contas em caso de irregularidades.
 
 # 🖼️ 7. Upload e Armazenamento de Imagens
