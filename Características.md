@@ -1,0 +1,3 @@
+- Escalável e de alta disponibilidade.
+- Suporte total a SQL.
+- Integração nativa com serviços do Azure.
