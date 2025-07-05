@@ -1,7 +1,6 @@
 O sistema interage com três tipos principais de usuários:
 
 **Usuário Visitante:**
-
 Pesquisar serviços com filtros
 Visualizar serviços disponíveis
 Cadastrar-se como prestador
