@@ -26,12 +26,18 @@ auth.middleware.js – Middleware de autenticação que valida tokens ou sessõe
 
 ## O sistema está subdividido nos seguintes componentes:
 
-**Frontend:**A interface gráfica do sistema foi desenvolvida com (React ou Bootstrap), que consome a API REST, utilizando ferramentas modernas para melhorar desempenho e usabilidade.
-**API de Serviços:**Responsável pela lógica de negócio, validações e exposição dos endpoints da aplicação.
-**Módulo de Autenticação:**Gerencia login, geração de tokens e segurança das sessões.
-**Módulo Administrativo:**Interface e lógica para moderação de serviços por parte dos administradores.
-**Banco de Dados:**Armazena serviços, usuários, sessões e outras entidades.
-**Armazenamento de Imagens:**Upload e acesso de arquivos de imagem dos serviços cadastrados.
+**Frontend:**
+A interface gráfica do sistema foi desenvolvida com (React ou Bootstrap), que consome a API REST, utilizando ferramentas modernas para melhorar desempenho e usabilidade.
+**API de Serviços:**
+Responsável pela lógica de negócio, validações e exposição dos endpoints da aplicação.
+**Módulo de Autenticação:**
+Gerencia login, geração de tokens e segurança das sessões.
+**Módulo Administrativo:**
+Interface e lógica para moderação de serviços por parte dos administradores.
+**Banco de Dados:**
+Armazena serviços, usuários, sessões e outras entidades.
+**Armazenamento de Imagens:**
+Upload e acesso de arquivos de imagem dos serviços cadastrados.
 
 
 ![WhatsApp Image 2025-07-05 at 12 07 08](https://github.com/user-attachments/assets/9d07d7a2-51ca-485c-842e-6402f7ef5a17)
