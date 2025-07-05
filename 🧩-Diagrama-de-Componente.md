@@ -2,9 +2,9 @@ O **Diagrama de Componente** apresenta a arquitetura modular do sistema, destaca
 
 ## 🎯 Objetivo
 
-- Mostrar os **módulos principais** que compõem o sistema (frontend, backend, banco de dados).
-- Detalhar os **componentes internos** de cada módulo.
-- Identificar **interfaces e dependências** entre os componentes.
+- Nós queremos mostrar os **módulos principais** que compõem o sistema (frontend, backend, banco de dados).
+- Nós queremos detalhar os **componentes internos** de cada módulo.
+- Nós queremos identificar **interfaces e dependências** entre os componentes.
 
 ## Camada de Rotas (*.routes.js) 
 Cada arquivo de rota direciona as requisições para os controladores correspondentes: 
