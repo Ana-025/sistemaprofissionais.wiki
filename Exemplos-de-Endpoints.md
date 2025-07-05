@@ -1,1 +1,4 @@
-jjj
+- **POST:** Utilizado para cadastrar novos serviços e realizar login. 
+- **GET:** Responsável pela exibição e consulta de serviços disponíveis. 
+- **PUT:** Utilizado para a edição de serviços existentes. 
+- **DELETE:** Responsável pela exclusão de serviços. 
