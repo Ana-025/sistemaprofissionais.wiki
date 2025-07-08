@@ -23,16 +23,14 @@ Gerenciar perfis de prestadores.
 
 ## 🧱 Componentes
 
-- **Frontend:** Desenvolvido com React, exibe a interface gráfica e lida com a interação do usuário.
 - **Backend:** Criado com Express.js (Node.js), processa as requisições recebidas e realiza operações no banco.
 - **Banco de Dados:** Utilizamos Azure SQL, com consultas SQL do tipo CRUD (Create, Read, Update, Delete).
 
 ## 🔄 Fluxo de Interação
 
 1. O usuário interage com o sistema via navegador.
-2. O frontend (React) transforma as ações em requisições HTTP.
-3. O backend (Express.js) processa as requisições e acessa o Azure SQL.
-4. Os dados são persistidos ou recuperados no banco e retornados ao frontend.
+2. O backend (Express.js) processa as requisições e acessa o Azure SQL.
+3. Os dados são persistidos ou recuperados no banco.
 
 **1. Usuário Visitante**
 -**Pesquisar Serviços:** Permite busca por filtros como nome, categoria, localização etc.
