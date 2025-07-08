@@ -28,5 +28,5 @@ Alterar permissões, bloquear ou excluir contas em caso de irregularidades.
 
 # 🖼️ 7. Upload e Armazenamento de Imagens
 Upload de imagens associadas aos serviços (feita pelo prestador).
-Armazenamento externo (ex: Azure Blob Storage ou similar).
+Armazenamento externo (ex: Azure Blob Storage).
 Recuperação e exibição nas páginas de visualização pública.
