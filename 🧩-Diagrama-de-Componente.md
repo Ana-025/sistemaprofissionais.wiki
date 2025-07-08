@@ -2,7 +2,7 @@ O **Diagrama de Componente** apresenta a arquitetura modular do sistema, destaca
 
 ## 🎯 Objetivo
 
-- Nós queremos mostrar os **módulos principais** que compõem o sistema (frontend, backend, banco de dados).
+- Nós queremos mostrar os **módulos principais** que compõem o sistema (backend, banco de dados).
 - Nós queremos detalhar os **componentes internos** de cada módulo.
 - Nós queremos identificar **interfaces e dependências** entre os componentes.
 
@@ -26,8 +26,6 @@ auth.middleware.js – Middleware de autenticação que valida tokens ou sessõe
 
 ## O sistema está subdividido nos seguintes componentes:
 
-**Frontend:**
-A interface gráfica do sistema foi desenvolvida com (React ou Bootstrap), que consome a API REST, utilizando ferramentas modernas para melhorar desempenho e usabilidade.
 **API de Serviços:**
 Responsável pela lógica de negócio, validações e exposição dos endpoints da aplicação.
 **Módulo de Autenticação:**
