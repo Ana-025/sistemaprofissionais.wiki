@@ -46,5 +46,5 @@ Gerenciar perfis de prestadores.
 -**Gerenciar Prestadores:** Visualização e controle dos perfis (ex: banir, suspender, editar permissões).
 
 
-![WhatsApp Image 2025-07-05 at 12 06 42](https://github.com/user-attachments/assets/5b1fe8af-d47e-412d-9fc9-88268294ab55)
+![image](https://github.com/user-attachments/assets/4379eeda-8c85-436c-8505-fea2bfc74ae6)
 
