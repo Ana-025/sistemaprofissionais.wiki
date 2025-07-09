@@ -2,7 +2,7 @@ Apresenta uma divisão clara entre as camadas Backend, com comunicação via API
 
 O nosso sistema é dividido em contêineres que representam os principais blocos técnicos da arquitetura:
 
-## 🔹 1. Backend API (Node.js ou Django)
+## 🔹 1. Backend API (Node.js)
 - Contém a lógica de negócios e expõe os endpoints REST.
 - Desenvolvido em Node.js com Express.js.
 
