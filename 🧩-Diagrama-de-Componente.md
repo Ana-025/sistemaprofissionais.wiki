@@ -38,5 +38,5 @@ Armazena serviços, usuários, sessões e outras entidades.
 Upload e acesso de arquivos de imagem dos serviços cadastrados.
 
 
-![WhatsApp Image 2025-07-05 at 12 07 08](https://github.com/user-attachments/assets/9d07d7a2-51ca-485c-842e-6402f7ef5a17)
+![image](https://github.com/user-attachments/assets/0eb410dc-589c-4560-bb1d-9ebb326a689e)
 
